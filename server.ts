@@ -2524,6 +2524,20 @@ async function startServer() {
     res.status(404).json({ error: 'API endpoint not found.' });
   });
 
+// Google Search Console XML Sitemap
+app.get('/sitemap.xml', (_req: Request, res: Response) => {
+  res.status(200).type('application/xml').send(
+    `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://vaultchat-rqj.onrender.com/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>`
+  );
+});
+
   if (process.env.NODE_ENV !== 'production') {
     const vite = await createViteServer({
       server: { middlewareMode: true },
