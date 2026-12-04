@@ -2530,7 +2530,7 @@ app.get('/sitemap.xml', (_req: Request, res: Response) => {
     `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://vaultchat-rqj.onrender.com/</loc>
+   <loc>https://vaultchat-rqij.onrender.com/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
